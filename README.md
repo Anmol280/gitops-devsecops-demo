@@ -18,6 +18,13 @@ Argo CD (inside Minikube)
 ```
 
 ## Quick Setup
+## Live Deployment & Verification
+
+### Argo CD Dashboard (Synced & Healthy)
+![Argo CD Synced and Healthy](docs/images/argocd-healthy.png)
+
+### Live API Response (Minikube)
+![Live JSON Response](docs/images/live-api-response.png)
 
 ### 1. Local Docker Test (Optional quick check)
 ```bash
